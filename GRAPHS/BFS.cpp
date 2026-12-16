@@ -29,19 +29,9 @@ void BFS(vector<vector<int>> adj, int start) {
   }
 }
 
-void printAdjList(vector<vector<int>> adjacencyList) {
-  for (int i = 0; i < adjacencyList.size(); i++) {
-    cout << "Vertex :" << i << endl;
-    for (int j = 0; j < adjacencyList[i].size(); j++) {
-      cout << "   edge :" << adjacencyList[i][j] << endl;
-    }
-  }
-}
-
 int main() {
   int vectorCount = 5;
   vector<vector<int>> adjacencyList = {{1, 2}, {2}, {1, 0}};
-  // printAdjList(adjacencyList);
 
   BFS(adjacencyList, 0);
 
